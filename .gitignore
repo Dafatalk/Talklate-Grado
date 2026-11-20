@@ -1,0 +1,59 @@
+# Secretos
+.env
+*.pem
+*.key
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Build
+dist/
+build/
+node_modules/
+
+# IDE
+.idea/
+.vscode/settings.json
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# QR del frontend generado por run-talklate.sh al levantar (artefacto local)
+talklate-qr.png
+
+# SurrealDB / SQLite — store local de datos (no versionar)
+.surrealdb/
+*.db
+backend/data/
+
+# Archivos temporales de Office y editores
+~$*
+*.swp
+
+# Tooling de agentes / IA (local, no versionar)
+.atl/
+.codegraph/
+.cc-writes/
+
+# Skills de agentes instaladas localmente (17 MB). Reinstalar con: npx skills add tt-a1i/archify
+# Se versiona solo skills-lock.json para que el equipo reproduzca la misma version.
+.agents/
+.claude/skills/
+
+# Respaldos y duplicados de sincronizacion (iCloud crea "archivo 2.ext")
+*.bak
+* 2.*
+backend/medicion-voz/
+
+# Pruebas de punta a punta (Playwright) y reportes de Trivy
+e2e/node_modules/
+e2e/reporte/
+e2e/test-results/
+trivy-reporte.txt
